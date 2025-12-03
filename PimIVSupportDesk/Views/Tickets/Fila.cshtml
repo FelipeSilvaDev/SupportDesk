@@ -1,0 +1,101 @@
+﻿@using PimIVSupportDesk.Models
+@model IEnumerable<PimIVSupportDesk.Models.Ticket>
+
+@{
+    ViewData["Title"] = "Fila de chamados";
+    var urgenciaSelecionada = ViewBag.UrgenciaSelecionada as string;
+}
+
+<h3 class="mt-3 mb-3">Fila de chamados em aberto</h3>
+
+<form method="get" class="row g-2 mb-3">
+    <div class="col-sm-4">
+        <label class="form-label">Filtrar por urgência</label>
+        <select name="urgencia" class="form-select">
+            <option value="">Todas</option>
+            <option value="Baixa"
+                    selected="@(urgenciaSelecionada == "Baixa" ? "selected" : null)">Baixa</option>
+            <option value="Media"
+                    selected="@(urgenciaSelecionada == "Media" ? "selected" : null)">Média</option>
+            <option value="Alta"
+                    selected="@(urgenciaSelecionada == "Alta" ? "selected" : null)">Alta</option>
+        </select>
+    </div>
+    <div class="col-sm-3 d-flex align-items-end">
+        <button type="submit" class="btn btn-primary me-2">Aplicar filtro</button>
+        <a asp-action="Fila" class="btn btn-outline-secondary">Limpar</a>
+    </div>
+</form>
+
+<div class="card shadow-sm">
+    <div class="card-body p-0">
+        @if (!Model.Any())
+        {
+            <p class="m-3 text-muted">Não há chamados em aberto com esse filtro.</p>
+        }
+        else
+        {
+            <div class="table-responsive">
+                <table class="table mb-0">
+                    <thead>
+                        <tr>
+                            <th>Solicitante</th>
+                            <th>Título</th>
+                            <th>Categoria</th>
+                            <th>Urgência</th>
+                            <th>Status / ação</th>
+                            <th>Abertura</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var t in Model)
+                        {
+                            <tr>
+                                <td>@t.User?.Name</td>
+                                <td>@t.Title</td>
+                                <td>@t.Category?.Name</td>
+                                <td>@t.Urgency</td>
+                                <td>
+                                    @* badge bonitinha pro status *@
+                                    @if (t.Status == TicketStatus.Aberto)
+                                    {
+                                        <span class="badge bg-secondary">Aberto</span>
+                                    }
+                                    else if (t.Status == TicketStatus.EmAndamento)
+                                    {
+                                        <span class="badge bg-info text-dark">Em andamento</span>
+                                    }
+                                    else if (t.Status == TicketStatus.Resolvido)
+                                    {
+                                        <span class="badge bg-success">Resolvido</span>
+                                    }
+                                    else if (t.Status == TicketStatus.Cancelado)
+                                    {
+                                        <span class="badge bg-danger">Cancelado</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-light text-dark">@t.Status</span>
+                                    }
+                                </td>
+                                <td>@t.CreatedAt.ToString("dd/MM/yyyy HH:mm")</td>
+                                <td class="text-end">
+                                    <a asp-action="Chat" asp-route-id="@t.Id"
+                                       class="btn btn-sm btn-outline-secondary">
+                                        Atender com IA
+                                    </a>
+                                    <a asp-action="Edit" asp-route-id="@t.Id"
+                                       class="btn btn-sm btn-outline-primary ms-1">
+                                        Editar
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+
+                </table>
+            </div>
+        }
+    </div>
+</div>

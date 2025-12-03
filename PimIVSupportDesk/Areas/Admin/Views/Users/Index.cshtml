@@ -1,0 +1,61 @@
+﻿@model IEnumerable<PimIVSupportDesk.Models.ApplicationUser>
+
+@{
+    ViewData["Title"] = "Gestão de usuários";
+}
+
+<h3 class="mt-3 mb-3">Gestão de usuários</h3>
+
+<div class="mb-3">
+    <a asp-action="Create" class="btn btn-primary">
+        Criar novo usuário
+    </a>
+</div>
+
+<div class="card shadow-sm">
+    <div class="card-body p-0">
+        @if (!Model.Any())
+        {
+            <p class="m-3 text-muted">Nenhum usuário cadastrado.</p>
+        }
+        else
+        {
+            <div class="table-responsive">
+                <table class="table mb-0">
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>E-mail</th>
+                            <th>Matrícula</th>
+                            <th>Setor</th>
+                            <th>Perfil</th>
+                            <th></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var u in Model)
+                        {
+                            <tr>
+                                <td>@u.Name</td>
+                                <td>@u.Email</td>
+                                <td>@u.Matricula</td>
+                                <td>@u.Setor</td>
+                                <td>@u.Role</td>
+                                <td class="text-end">
+                                    <a asp-action="Edit" asp-route-id="@u.Id"
+                                       class="btn btn-sm btn-outline-primary">
+                                        Editar
+                                    </a>
+                                    <a asp-action="Delete" asp-route-id="@u.Id"
+                                       class="btn btn-sm btn-outline-danger ms-1">
+                                        Excluir
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+    </div>
+</div>

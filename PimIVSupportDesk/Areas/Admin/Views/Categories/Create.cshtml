@@ -1,0 +1,42 @@
+@using PimIVSupportDesk.Models
+@model PimIVSupportDesk.Models.Category
+
+@{
+    ViewData["Title"] = "Nova categoria";
+}
+
+<h3>Nova categoria</h3>
+
+<form asp-action="Create">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+    <div class="mb-3">
+        <label asp-for="Name" class="form-label"></label>
+        <input asp-for="Name" class="form-control" />
+        <span asp-validation-for="Name" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Description" class="form-label"></label>
+        <input asp-for="Description" class="form-control" />
+        <span asp-validation-for="Description" class="text-danger"></span>
+    </div>
+
+    <!-- AQUI entra o campo de urgência padrão -->
+    <div class="mb-3">
+        <label asp-for="DefaultUrgency" class="form-label"></label>
+        <select asp-for="DefaultUrgency"
+                class="form-select"
+                asp-items="Html.GetEnumSelectList<PimIVSupportDesk.Models.TicketUrgency>()">
+        </select>
+        <span asp-validation-for="DefaultUrgency" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Salvar</button>
+    <a asp-action="Index" class="btn btn-outline-secondary">Voltar</a>
+</form>
+
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

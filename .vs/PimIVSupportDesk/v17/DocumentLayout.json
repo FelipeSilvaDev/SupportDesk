@@ -1,0 +1,904 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\controllers\\ticketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\controllers\\ticketscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\services\\geminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\services\\geminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\services\\geminioptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\services\\geminioptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\services\\igeminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\services\\igeminiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\viewmodels\\adminuserformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\viewmodels\\adminuserformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\views\\tickets\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\views\\tickets\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\views\\tickets\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\views\\tickets\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\models\\ticketurgency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\models\\ticketurgency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\areas\\admin\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\areas\\admin\\views\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\areas\\admin\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\areas\\admin\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\migrations\\20251202165306_adddefaulturgencytocategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\migrations\\20251202165306_adddefaulturgencytocategory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\models\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\views\\faq\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\views\\faq\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\controllers\\faqcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\controllers\\faqcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\areas\\admin\\views\\home\\historicoia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\areas\\admin\\views\\home\\historicoia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\areas\\admin\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\areas\\admin\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\areas\\admin\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\areas\\admin\\views\\users\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\areas\\admin\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\areas\\admin\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\areas\\admin\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\areas\\admin\\views\\users\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\areas\\admin\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\areas\\admin\\views\\users\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\areas\\admin\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\areas\\admin\\views\\users\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\areas\\admin\\views\\home\\detalheia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\areas\\admin\\views\\home\\detalheia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\areas\\admin\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\migrations\\20251202124601_addiareport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\migrations\\20251202124601_addiareport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\models\\iareport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\models\\iareport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\areas\\admin\\views\\home\\resumoia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\areas\\admin\\views\\home\\resumoia.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\views\\tickets\\fila.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\views\\tickets\\fila.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\models\\ticketstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\models\\ticketstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\views\\tickets\\recentes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\views\\tickets\\recentes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\views\\tickets\\chat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\views\\tickets\\chat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\viewmodels\\admindashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\viewmodels\\admindashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\services\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\services\\passwordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\viewmodels\\dashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\models\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\models\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|c:\\users\\carlo\\downloads\\facul\\sistemawebpimiv\\sistemawebpimiv\\pimivsupportdesk\\migrations\\20251201141611_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1882A651-FE37-4B19-8E37-748E842B36E8}|PimIVSupportDesk\\PimIVSupportDesk.csproj|solutionrelative:pimivsupportdesk\\migrations\\20251201141611_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Models\\Ticket.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Models\\Ticket.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Models\\Ticket.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Models\\Ticket.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAwwBwAAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T16:46:55.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminUserFormViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\ViewModels\\AdminUserFormViewModel.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\ViewModels\\AdminUserFormViewModel.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\ViewModels\\AdminUserFormViewModel.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\ViewModels\\AdminUserFormViewModel.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAwwA8AAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T13:08:50.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IGeminiService.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Services\\IGeminiService.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Services\\IGeminiService.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Services\\IGeminiService.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Services\\IGeminiService.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAA5wBgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T18:00:18.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GeminiService.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Services\\GeminiService.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Services\\GeminiService.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Services\\GeminiService.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Services\\GeminiService.cs",
+              "ViewState": "AQIAACAAAAAAAAAAAAAswIkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T01:36:54.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GeminiOptions.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Services\\GeminiOptions.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Services\\GeminiOptions.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Services\\GeminiOptions.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Services\\GeminiOptions.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T01:37:52.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TicketsController.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Controllers\\TicketsController.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Controllers\\TicketsController.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Controllers\\TicketsController.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Controllers\\TicketsController.cs",
+              "ViewState": "AQIAALAAAAAAAAAAAAAAwLkAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:34:42.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\appsettings.json",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\appsettings.json",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\appsettings.json",
+              "RelativeToolTip": "PimIVSupportDesk\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-01T13:49:02.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Views\\Tickets\\Edit.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Views\\Tickets\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Views\\Tickets\\Edit.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Views\\Tickets\\Edit.cshtml",
+              "ViewState": "AQIAADYAAAAAAAAAAAAYwEcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T14:05:17.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAABcAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T17:12:01.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Views\\Tickets\\Create.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Views\\Tickets\\Create.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Views\\Tickets\\Create.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Views\\Tickets\\Create.cshtml",
+              "ViewState": "AQIAABcAAAAAAAAAAAAYwCIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T14:03:58.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAIwB4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T14:04:15.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEIAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T14:28:10.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TicketUrgency.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Models\\TicketUrgency.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Models\\TicketUrgency.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Models\\TicketUrgency.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Models\\TicketUrgency.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAIwBMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T16:40:51.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20251202165306_AddDefaultUrgencyToCategory.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Migrations\\20251202165306_AddDefaultUrgencyToCategory.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Migrations\\20251202165306_AddDefaultUrgencyToCategory.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Migrations\\20251202165306_AddDefaultUrgencyToCategory.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Migrations\\20251202165306_AddDefaultUrgencyToCategory.cs",
+              "ViewState": "AQIAAB8AAAAAAAAAAAAgwCQAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T16:53:09.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Areas\\Admin\\Views\\Categories\\Create.cshtml",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAABsAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T17:04:31.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Controllers\\CategoriesController.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAIwAoAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T13:33:25.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ResumoIA.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\Home\\ResumoIA.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Areas\\Admin\\Views\\Home\\ResumoIA.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\Home\\ResumoIA.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Areas\\Admin\\Views\\Home\\ResumoIA.cshtml",
+              "ViewState": "AQIAAC8AAAAAAAAAAAAswEUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T12:27:02.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Models\\Category.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Models\\Category.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T04:07:40.43Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Controllers\\AccountController.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAiwGoAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:40:56.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Program.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Program.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Program.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T14:12:25.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Views\\Account\\Register.cshtml",
+              "ViewState": "AQIAADYAAAAAAAAAAAAwwEkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T14:06:57.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Areas\\Admin\\Controllers\\CategoriesController.cs",
+              "ViewState": "AQIAAF4AAAAAAAAAAAAwwHQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T13:41:35.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FaqController.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Controllers\\FaqController.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Controllers\\FaqController.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Controllers\\FaqController.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Controllers\\FaqController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T13:50:46.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20251202124601_AddIaReport.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Migrations\\20251202124601_AddIaReport.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Migrations\\20251202124601_AddIaReport.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Migrations\\20251202124601_AddIaReport.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Migrations\\20251202124601_AddIaReport.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T12:46:03.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Views\\Faq\\Index.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Views\\Faq\\Index.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Views\\Faq\\Index.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Views\\Faq\\Index.cshtml",
+              "ViewState": "AQIAAJgAAAAAAAAAAAAswKsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T13:51:13.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "HistoricoIA.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\Home\\HistoricoIA.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Areas\\Admin\\Views\\Home\\HistoricoIA.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\Home\\HistoricoIA.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Areas\\Admin\\Views\\Home\\HistoricoIA.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAC8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T12:47:45.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Areas\\Admin\\Controllers\\UsersController.cs",
+              "ViewState": "AQIAAIgAAAAAAAAAAAAowJoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T19:16:48.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\Users\\Delete.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Areas\\Admin\\Views\\Users\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\Users\\Delete.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Areas\\Admin\\Views\\Users\\Delete.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T13:11:49.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\Users\\Create.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Areas\\Admin\\Views\\Users\\Create.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\Users\\Create.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Areas\\Admin\\Views\\Users\\Create.cshtml",
+              "ViewState": "AQIAACwAAAAAAAAAAAAswDwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T13:10:41.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\Users\\Edit.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Areas\\Admin\\Views\\Users\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\Users\\Edit.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Areas\\Admin\\Views\\Users\\Edit.cshtml",
+              "ViewState": "AQIAACgAAAAAAAAAAAAswDsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T13:11:30.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\Users\\Index.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Areas\\Admin\\Views\\Users\\Index.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\Users\\Index.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Areas\\Admin\\Views\\Users\\Index.cshtml",
+              "ViewState": "AQIAACoAAAAAAAAAAAAswD0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T19:17:33.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DetalheIA.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\Home\\DetalheIA.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Areas\\Admin\\Views\\Home\\DetalheIA.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\Home\\DetalheIA.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Areas\\Admin\\Views\\Home\\DetalheIA.cshtml",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T12:48:16.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Chat.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Views\\Tickets\\Chat.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Views\\Tickets\\Chat.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Views\\Tickets\\Chat.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Views\\Tickets\\Chat.cshtml",
+              "ViewState": "AQIAAEMAAAAAAAAAAAAcwE8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T17:50:46.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IaReport.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Models\\IaReport.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Models\\IaReport.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Models\\IaReport.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Models\\IaReport.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T12:41:45.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Areas\\Admin\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAHwAAAAAAAAAAAAowIoAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T19:15:59.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T12:42:13.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAA5wBAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T12:42:19.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Fila.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Views\\Tickets\\Fila.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Views\\Tickets\\Fila.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Views\\Tickets\\Fila.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Views\\Tickets\\Fila.cshtml",
+              "ViewState": "AQIAADoAAAAAAAAAAAAowEYAAABQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T02:13:01.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Recentes.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Views\\Tickets\\Recentes.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Views\\Tickets\\Recentes.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Views\\Tickets\\Recentes.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Views\\Tickets\\Recentes.cshtml",
+              "ViewState": "AQIAAE8AAAAAAAAAAAAqwF4AAABXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-02T02:14:02.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Models\\ApplicationUser.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T04:07:42.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "TicketStatus.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Models\\TicketStatus.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Models\\TicketStatus.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Models\\TicketStatus.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Models\\TicketStatus.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T04:07:45.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAC8AAAAAAAAAAAAQwDwAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T19:16:20.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "AdminDashboardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\ViewModels\\AdminDashboardViewModel.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\ViewModels\\AdminDashboardViewModel.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\ViewModels\\AdminDashboardViewModel.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\ViewModels\\AdminDashboardViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T19:15:35.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "PasswordHasher.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Services\\PasswordHasher.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Services\\PasswordHasher.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Services\\PasswordHasher.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Services\\PasswordHasher.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T01:38:01.306Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "PimIVSupportDesk\\wwwroot\\css\\site.css",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-01T17:36:26.413Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAL4AAAAAAAAAAAAQwNIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T17:33:53.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Views\\_ViewImports.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T19:06:11.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAC8AAAAAAAAAAAAYwEwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T19:05:58.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "DashboardViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\ViewModels\\DashboardViewModel.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\ViewModels\\DashboardViewModel.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\ViewModels\\DashboardViewModel.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\ViewModels\\DashboardViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T19:05:41.422Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Models\\UserRole.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Models\\UserRole.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Models\\UserRole.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Models\\UserRole.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T19:19:32.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T19:30:09.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "PimIVSupportDesk\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T19:14:39.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "20251201141611_Inicial.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Migrations\\20251201141611_Inicial.cs",
+              "RelativeDocumentMoniker": "PimIVSupportDesk\\Migrations\\20251201141611_Inicial.cs",
+              "ToolTip": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\Migrations\\20251201141611_Inicial.cs",
+              "RelativeToolTip": "PimIVSupportDesk\\Migrations\\20251201141611_Inicial.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAxwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T14:16:12.092Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1009,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

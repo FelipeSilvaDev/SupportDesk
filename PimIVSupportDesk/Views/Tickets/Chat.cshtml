@@ -1,0 +1,180 @@
+﻿@model PimIVSupportDesk.Models.Ticket
+
+@{
+    ViewData["Title"] = "Atendimento IA";
+    var ultimaPergunta = ViewBag.UltimaPergunta as string;
+    var ultimaResposta = ViewBag.UltimaResposta as string;
+
+    var isTecnicoOuAdmin = User.IsInRole("Tecnico") || User.IsInRole("Administrador");
+}
+
+<h3 class="mt-3 mb-3">Atendimento IA</h3>
+
+<!-- 1. Dados do chamado (versão compacta) -->
+<div class="row">
+    <div class="col-lg-10 offset-lg-1">
+        <div class="card shadow-sm mb-2">
+            <div class="card-header">
+                Dados do chamado
+            </div>
+            <div class="card-body py-2">
+                <div class="d-flex flex-wrap align-items-center justify-content-between small mb-2">
+                    <div class="me-3">
+                        <div class="fw-bold">@Model.Title</div>
+                        <div class="text-muted">Categoria: @Model.Category?.Name</div>
+                    </div>
+                    <div class="me-3">
+                        <span class="badge bg-secondary me-1">Urgência: @Model.Urgency</span>
+                        <span class="badge bg-info text-dark">Status: @Model.Status</span>
+                    </div>
+                    <div class="text-muted">
+                        @Model.CreatedAt.ToString("dd/MM/yyyy HH:mm")
+                    </div>
+                </div>
+
+                <div class="small mb-2">
+                    <strong>Descrição:</strong>
+                    <div class="border rounded p-2 bg-light"
+                         style="max-height: 100px; overflow-y: auto; white-space:pre-wrap;">
+                        @Model.Description
+                    </div>
+                </div>
+
+                <!-- 🔹 NOVO BLOCO: status + botões -->
+                <div class="d-flex justify-content-between align-items-center small">
+                    <span>
+                        <strong>Status atual:</strong>
+                        <span class="badge bg-info text-dark">@Model.Status</span>
+                    </span>
+
+                    <div>
+                        @* Técnico / Admin: podem resolver e cancelar *@
+                        @if (isTecnicoOuAdmin)
+                        {
+                            <form asp-action="Encerrar" asp-route-id="@Model.Id" method="post" class="d-inline">
+                                @Html.AntiForgeryToken()
+                                <button type="submit" class="btn btn-sm btn-success">
+                                    Marcar como resolvido
+                                </button>
+                            </form>
+
+                            <form asp-action="Cancelar" asp-route-id="@Model.Id" method="post" class="d-inline ms-1">
+                                @Html.AntiForgeryToken()
+                                <button type="submit" class="btn btn-sm btn-outline-danger">
+                                    Cancelar chamado
+                                </button>
+                            </form>
+                        }
+                        else
+                        {
+                            @* Usuário comum: só consegue cancelar *@
+                            <form asp-action="Cancelar" asp-route-id="@Model.Id" method="post" class="d-inline">
+                                @Html.AntiForgeryToken()
+                                <button type="submit" class="btn btn-sm btn-outline-danger">
+                                    Cancelar chamado
+                                </button>
+                            </form>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 2. Formulário logo abaixo dos dados -->
+<div class="row">
+    <div class="col-lg-10 offset-lg-1">
+        <div class="card shadow-sm mb-2">
+            <div class="card-header">
+                Enviar nova mensagem para a IA
+            </div>
+            <div class="card-body">
+                <form asp-action="Chat" method="post">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" name="id" value="@Model.Id" />
+                    <div class="mb-3">
+                        <label class="form-label">
+                            Conte para a IA o que você já fez ou o que mudou:
+                        </label>
+                        <textarea name="mensagem"
+                                  class="form-control"
+                                  rows="3"
+                                  placeholder="Ex: Já reiniciei o modem e verifiquei os cabos, mas continuo sem conexão."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar para a IA</button>
+                    <a asp-action="Index" class="btn btn-outline-secondary ms-2">Ver meus chamados</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 3. Última interação -->
+<div class="row">
+    <div class="col-lg-10 offset-lg-1">
+        @if (!string.IsNullOrWhiteSpace(ultimaPergunta) || !string.IsNullOrWhiteSpace(ultimaResposta))
+        {
+            <div class="card shadow-sm mb-2">
+                <div class="card-header">
+                    Última interação
+                </div>
+                <div class="card-body">
+                    @if (!string.IsNullOrWhiteSpace(ultimaPergunta))
+                    {
+                        <div class="mb-3">
+                            <div class="small text-muted mb-1">Você:</div>
+                            <div class="border rounded p-2 bg-light">
+                                @ultimaPergunta
+                            </div>
+                        </div>
+                    }
+
+                    @if (!string.IsNullOrWhiteSpace(ultimaResposta))
+                    {
+                        <div>
+                            <div class="small text-muted mb-1">Assistente IA:</div>
+                            <div class="border rounded p-2 bg-primary text-white">
+                                <pre class="mb-0" style="white-space:pre-wrap;">@ultimaResposta</pre>
+                            </div>
+                        </div>
+                    }
+                    else
+                    {
+                        <p class="text-muted mb-0">
+                            Não foi possível obter uma nova resposta da IA neste momento.
+                        </p>
+                    }
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+<!-- 4. Histórico completo (sem barra interna, aparece tudo) -->
+<div class="row mb-4">
+    <div class="col-lg-10 offset-lg-1">
+        <div class="card shadow-sm">
+            <div class="card-header">
+                Histórico completo do atendimento
+            </div>
+            <div class="card-body">
+                @if (!string.IsNullOrWhiteSpace(Model.AiSuggestion))
+                {
+                    <div class="border rounded p-3 bg-primary text-white">
+                        <pre class="mb-0" style="white-space:pre-wrap;">
+                            @Model.AiSuggestion
+                            </pre>
+                    </div>
+                }
+                else
+                {
+                    <p class="text-muted mb-0">
+                        Ainda não há histórico de respostas da IA para este chamado.
+                    </p>
+                }
+            </div>
+        </div>
+    </div>
+</div>
+

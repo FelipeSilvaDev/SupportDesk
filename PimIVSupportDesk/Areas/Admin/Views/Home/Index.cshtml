@@ -1,0 +1,118 @@
+﻿@model PimIVSupportDesk.ViewModels.AdminDashboardViewModel
+
+@{
+    var isAdmin = User.IsInRole("Administrador");
+    ViewData["Title"] = isAdmin ? "Painel do Administrador" : "Painel de Suporte do Técnico";
+}
+
+<h3 class="mt-3 mb-3">
+    @(isAdmin ? "Painel do Administrador" : "Painel de Suporte do Técnico")
+</h3>
+
+<!-- Cards de resumo -->
+<div class="row mb-4">
+    <div class="col-md-3 mb-2">
+        <div class="card shadow-sm text-center h-100">
+            <div class="card-body">
+                <div class="text-muted small">Chamados totais</div>
+                <div class="display-6">@Model.TotalTickets</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3 mb-2">
+        <div class="card shadow-sm text-center h-100">
+            <div class="card-body">
+                <div class="text-muted small">Chamados abertos</div>
+                <div class="display-6">@Model.OpenTickets</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3 mb-2">
+        <div class="card shadow-sm text-center h-100">
+            <div class="card-body">
+                <div class="text-muted small">Outros status</div>
+                <div class="display-6">@Model.ClosedTickets</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3 mb-2">
+        <div class="card shadow-sm text-center h-100">
+            <div class="card-body">
+                <div class="text-muted small">Usuários / Admins</div>
+                <div class="display-6">
+                    @Model.TotalUsers <span class="small">(@Model.AdminCount admin)</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Atalhos para funcionalidades do suporte -->
+<div class="row mb-4">
+    <div class="col-md-6 mb-2">
+        <div class="card shadow-sm h-100">
+            <div class="card-header">Fila de chamados</div>
+            <div class="card-body">
+                <p class="mb-2">
+                    Acesse a fila de chamados em aberto, ordenados por urgência e data.
+                </p>
+                <a asp-area="" asp-controller="Tickets" asp-action="Fila" class="btn btn-primary">
+                    Abrir fila de atendimento
+                </a>
+                <a asp-area="" asp-controller="Tickets" asp-action="Recentes"
+                   class="btn btn-outline-primary">
+                    Ver chamados recentes
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6 mb-2">
+        <div class="card shadow-sm h-100">
+            <div class="card-header">Chamados recentes</div>
+            <div class="card-body">
+                <p class="mb-2">
+                    Veja os últimos chamados registrados no sistema, de qualquer status.
+                </p>
+                <a asp-controller="Tickets" asp-action="Recentes"
+                   class="btn btn-outline-primary">
+                    Ver chamados recentes
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Gestão de usuários - só ADMIN vê -->
+@if (isAdmin)
+{
+    <div class="row mb-4">
+        <div class="col-md-6 mb-2">
+            <div class="card shadow-sm h-100">
+                <div class="card-header">Gestão de usuários</div>
+                <div class="card-body">
+                    <p class="mb-2">
+                        Consulte todos os usuários e gerencie permissões de administrador.
+                    </p>
+                    <a asp-area="Admin" asp-controller="Users" asp-action="Index"
+                       class="btn btn-primary">
+                        Abrir gestão de usuários
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 mb-2">
+            <div class="card shadow-sm h-100">
+                <div class="card-header">Dicas de administração</div>
+                <div class="card-body">
+                    <ul class="mb-0">
+                        <li>Mantenha poucos administradores com permissão alta.</li>
+                        <li>Monitore chamadas por categoria para identificar gargalos.</li>
+                        <li>Use a IA como apoio para revisar descrições dos chamados.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+}

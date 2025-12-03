@@ -1,0 +1,23 @@
+﻿@model PimIVSupportDesk.Models.IaReport
+
+@{
+    ViewData["Title"] = "Relatório IA";
+}
+
+<h3 class="mt-3 mb-3">Relatório IA gerado em @Model.CreatedAt.ToString("dd/MM/yyyy HH:mm")</h3>
+
+<div class="mb-3">
+    <span class="badge bg-secondary">Período: @Model.PeriodoDias dia(s)</span>
+    <span class="badge bg-info text-dark ms-1">Chamados analisados: @Model.TicketsConsiderados</span>
+</div>
+
+<div class="card shadow-sm mb-3">
+    <div class="card-header">
+        Conteúdo gerado pela IA
+    </div>
+    <div class="card-body">
+        <pre class="mb-0" style="white-space:pre-wrap;">@Model.Conteudo</pre>
+    </div>
+</div>
+
+<a asp-action="HistoricoIA" class="btn btn-outline-secondary">Voltar ao histórico</a>

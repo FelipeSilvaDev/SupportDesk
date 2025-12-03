@@ -1,0 +1,1 @@
+// scripts gerais do sistema

@@ -1,0 +1,210 @@
+@model DashboardViewModel
+@using System.Security.Claims
+@using PimIVSupportDesk.Models
+
+@{
+    ViewData["Title"] = "Início";
+
+    var role = User.FindFirst(ClaimTypes.Role)?.Value;
+    bool isTecnicoOuAdmin =
+        role == UserRole.Tecnico.ToString() ||
+        role == UserRole.Administrador.ToString();
+}
+
+<div class="row mt-3">
+    @if (!isTecnicoOuAdmin)
+    {
+        <!-- BLOCO PARA COLABORADOR (usuário comum) -->
+        <div class="col-lg-8 mb-3">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h2 class="card-title mb-3">Bem-vindo ao Sistema de Chamados com IA</h2>
+                    <p class="lead">
+                        Abra chamados de TI e receba sugestões automáticas da inteligência
+                        artificial logo após registrar o problema.
+                    </p>
+                    <ul>
+                        <li><strong>Abertura rápida</strong> com título, descrição e categoria.</li>
+                        <li><strong>Resposta imediata</strong> da IA com possíveis soluções.</li>
+                        <li>Acompanhe o <strong>status</strong> dos seus chamados em um só lugar.</li>
+                    </ul>
+
+                    <div class="mt-3">
+                        <a asp-controller="Tickets" asp-action="Create" class="btn btn-primary me-2">
+                            Abrir novo chamado
+                        </a>
+                        <a asp-controller="Tickets" asp-action="Index" class="btn btn-outline-secondary">
+                            Ver meus chamados
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 mb-3">
+            <div class="card shadow-sm h-100">
+                <div class="card-header">
+                    Como funciona?
+                </div>
+                <div class="card-body">
+                    <ol class="mb-0">
+                        <li>Descreva o problema com o máximo de detalhes que puder.</li>
+                        <li>O sistema registra o chamado.</li>
+                        <li>A IA analisa o texto e sugere ações.</li>
+                        <li>Você pode continuar conversando com a IA na tela de atendimento.</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    }
+    else
+    {
+        <!-- BLOCO PARA TÉCNICO / ADMIN -->
+        <div class="col-lg-8 mb-3">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h2 class="card-title mb-3">Painel rápido de suporte</h2>
+                    <p class="lead">
+                        Visualize rapidamente a situação dos chamados e acesse a fila de atendimento.
+                    </p>
+                    <ul>
+                        <li><strong>Visão geral</strong> de todos os chamados do sistema.</li>
+                        <li>Acesso direto à <strong>fila de atendimento</strong> para trabalhar nos tickets.</li>
+                        <li>Use a IA como apoio para análise e solução dos problemas.</li>
+                    </ul>
+
+                    <div class="mt-3">
+                        <a asp-controller="Tickets" asp-action="Index" class="btn btn-primary me-2">
+                            Ver todos os chamados
+                        </a>
+
+                        @* Admin e Técnico podem acessar o painel de suporte *@
+                        @if (User.IsInRole("Administrador") || User.IsInRole("Tecnico"))
+                        {
+                            <a asp-area="Admin" asp-controller="Home" asp-action="Index"
+                               class="btn btn-outline-secondary">
+                                Abrir painel de suporte
+                            </a>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4 mb-3">
+            <div class="card shadow-sm h-100">
+                <div class="card-header">
+                    Dicas para o atendimento
+                </div>
+                <div class="card-body">
+                    <ul class="mb-0">
+                        <li>Use a IA para levantar hipóteses de causa raiz.</li>
+                        <li>Registre no chamado o que foi testado e os resultados.</li>
+                        <li>Priorize chamados urgentes e com maior impacto.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+<!-- Linha de KPIs (comportamento igual para todos, mas números mudam conforme o perfil) -->
+<div class="row mb-3">
+    <div class="col-md-4 mb-2">
+        <div class="card shadow-sm text-center">
+            <div class="card-body">
+                <div class="text-muted small">
+                    @(isTecnicoOuAdmin ? "Chamados totais no sistema" : "Meus chamados")
+                </div>
+                <div class="display-6">@Model.TotalTickets</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-2">
+        <div class="card shadow-sm text-center">
+            <div class="card-body">
+                <div class="text-muted small">Em aberto</div>
+                <div class="display-6">@Model.OpenTickets</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-2">
+        <div class="card shadow-sm text-center">
+            <div class="card-body">
+                <div class="text-muted small">
+                    @(isTecnicoOuAdmin ? "Outros status" : "Finalizados / em andamento")
+                </div>
+                <div class="display-6">@Model.OtherTickets</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Lista de últimos chamados -->
+<div class="row mb-4">
+    <div class="col-lg-12">
+        <div class="card shadow-sm">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                <span>
+                    @(isTecnicoOuAdmin ? "Últimos chamados do sistema" : "Meus últimos chamados")
+                </span>
+                <a asp-controller="Tickets" asp-action="Index" class="btn btn-sm btn-outline-primary">
+                    @(isTecnicoOuAdmin ? "Ver todos os chamados" : "Ver todos os meus chamados")
+                </a>
+            </div>
+            <div class="card-body p-0">
+                @if (Model.RecentTickets == null || !Model.RecentTickets.Any())
+                {
+                    <p class="m-3 text-muted">
+                        @(isTecnicoOuAdmin
+                            ? "Ainda não há chamados cadastrados no sistema."
+                            : "Você ainda não possui chamados cadastrados.")
+                    </p>
+                }
+                else
+                {
+                    <div class="table-responsive">
+                        <table class="table mb-0">
+                            <thead>
+                                <tr>
+                                    @if (isTecnicoOuAdmin)
+                                    {
+                                        <th>Solicitante</th>
+                                    }
+                                    <th>Título</th>
+                                    <th>Categoria</th>
+                                    <th>Urgência</th>
+                                    <th>Status</th>
+                                    <th>Data</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var t in Model.RecentTickets)
+                                {
+                                    <tr>
+                                        @if (isTecnicoOuAdmin)
+                                        {
+                                            <td>@t.User?.Name</td>
+                                        }
+                                        <td>@t.Title</td>
+                                        <td>@t.Category?.Name</td>
+                                        <td>@t.Urgency</td>
+                                        <td>@t.Status</td>
+                                        <td>@t.CreatedAt.ToString("dd/MM/yyyy HH:mm")</td>
+                                        <td class="text-end">
+                                            <a asp-controller="Tickets" asp-action="Chat" asp-route-id="@t.Id"
+                                               class="btn btn-sm btn-outline-secondary">
+                                                Atender com IA
+                                            </a>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>

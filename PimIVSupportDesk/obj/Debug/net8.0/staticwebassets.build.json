@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "Hash": "WQLkqpZYvOc7srA/bpQVH/i86dckcr1KJ0xPUWHAPZk=",
+  "Source": "PimIVSupportDesk",
+  "BasePath": "_content/PimIVSupportDesk",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "PimIVSupportDesk\\wwwroot",
+      "Source": "PimIVSupportDesk",
+      "ContentRoot": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\wwwroot\\",
+      "BasePath": "_content/PimIVSupportDesk",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\wwwroot\\css\\site.css",
+      "SourceId": "PimIVSupportDesk",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\wwwroot\\",
+      "BasePath": "_content/PimIVSupportDesk",
+      "RelativePath": "css/site.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\css\\site.css"
+    },
+    {
+      "Identity": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\wwwroot\\js\\site.js",
+      "SourceId": "PimIVSupportDesk",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\wwwroot\\",
+      "BasePath": "_content/PimIVSupportDesk",
+      "RelativePath": "js/site.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\js\\site.js"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+@model PimIVSupportDesk.ViewModels.RegisterViewModel
+@{
+    ViewData["Title"] = "Cadastro";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-7">
+        <div class="card shadow-sm">
+            <div class="card-body">
+                <h3 class="card-title mb-3">Cadastro de colaborador</h3>
+
+                <form asp-action="Register" method="post">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="Name" class="form-label"></label>
+                            <input asp-for="Name" class="form-control" />
+                            <span asp-validation-for="Name" class="text-danger"></span>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="Email" class="form-label"></label>
+                            <input asp-for="Email" class="form-control" />
+                            <span asp-validation-for="Email" class="text-danger"></span>
+                        </div>
+                    </div>
+
+                    <!-- Matrícula só informativa, gerada pelo sistema -->
+                    <div class="mb-3">
+                        <label class="form-label">Matrícula</label>
+                        <input class="form-control" value="Gerada automaticamente pelo sistema" disabled />
+                        <div class="form-text">
+                            Após o cadastro, o sistema cria uma matrícula única para o seu usuário.
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="Password" class="form-label"></label>
+                            <input asp-for="Password" class="form-control" />
+                            <span asp-validation-for="Password" class="text-danger"></span>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label asp-for="ConfirmPassword" class="form-label"></label>
+                            <input asp-for="ConfirmPassword" class="form-control" />
+                            <span asp-validation-for="ConfirmPassword" class="text-danger"></span>
+                        </div>
+                    </div>
+
+                    <!-- Perfil fixo como colaborador, só informativo -->
+                    <div class="mb-3">
+                        <label class="form-label">Perfil</label>
+                        <input class="form-control" value="Colaborador" disabled />
+                        <div class="form-text">
+                            Caso necessário, o administrador poderá alterar seu perfil posteriormente.
+                        </div>
+                    </div>
+
+                    <div class="form-check mb-3">
+                        <input asp-for="ConsentLgpd" class="form-check-input" />
+                        <label asp-for="ConsentLgpd" class="form-check-label"></label>
+                        <span asp-validation-for="ConsentLgpd" class="text-danger"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100 mb-2">Cadastrar</button>
+                    <a asp-action="Login" class="btn btn-link w-100">Já tenho cadastro</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

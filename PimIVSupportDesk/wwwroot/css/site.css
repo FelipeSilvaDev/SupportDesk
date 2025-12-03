@@ -1,0 +1,12 @@
+body {
+    padding-bottom: 40px;
+}
+
+pre {
+    white-space: pre-wrap;
+}
+
+.card {
+    border-radius: 0.75rem;
+}
+

@@ -1,0 +1,32 @@
+﻿@model PimIVSupportDesk.Models.ApplicationUser
+
+@{
+    ViewData["Title"] = "Excluir usuário";
+    var erro = TempData["UserDeleteError"] as string;
+}
+
+<h3 class="mt-3 mb-3">Excluir usuário</h3>
+
+@if (ViewBag.TicketCount is int tc && tc > 0 && string.IsNullOrWhiteSpace(erro))
+{
+    <p class="mb-0">
+        Este usuário possui <strong>@tc</strong> chamado(s) registrado(s).
+        Você deve reatribuir esses chamados antes de excluí-lo.
+    </p>
+}
+else
+{
+    <div class="alert alert-warning">
+        Tem certeza que deseja excluir o usuário <strong>@Model.Name</strong> (@Model.Email)?
+        Essa ação não poderá ser desfeita.
+    </div>
+}
+
+<form asp-action="Delete" method="post">
+    @Html.AntiForgeryToken()
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger" @(!string.IsNullOrWhiteSpace(erro) ? "disabled" : "")>
+        Excluir
+    </button>
+    <a asp-action="Index" class="btn btn-outline-secondary ms-2">Cancelar</a>
+</form>

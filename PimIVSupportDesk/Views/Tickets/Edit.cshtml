@@ -1,0 +1,71 @@
+@model PimIVSupportDesk.Models.Ticket
+@using Microsoft.AspNetCore.Mvc.Rendering
+
+@{
+    ViewData["Title"] = "Editar chamado";
+
+    // true se for Administrador ou Técnico
+    bool isSuporte = User.IsInRole("Administrador") || User.IsInRole("Tecnico");
+}
+
+<h3>Editar chamado</h3>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="mb-3">
+        <label asp-for="Title" class="form-label"></label>
+        <input asp-for="Title" class="form-control" />
+        <span asp-validation-for="Title" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="Description" class="form-label"></label>
+        <textarea asp-for="Description" class="form-control" rows="4"></textarea>
+        <span asp-validation-for="Description" class="text-danger"></span>
+    </div>
+
+    <div class="row">
+        <!-- Categoria -->
+        <div class="col-md-4 mb-3">
+            <label asp-for="CategoryId" class="form-label"></label>
+            <select asp-for="CategoryId"
+                    class="form-select"
+                    asp-items="@(new SelectList(ViewBag.Categories, "Id", "Name"))">
+            </select>
+            <span asp-validation-for="CategoryId" class="text-danger"></span>
+        </div>
+
+        <!-- Urgência -->
+        @if (isSuporte)
+        {
+            <!-- Técnico/Admin: podem alterar a urgência -->
+            <div class="col-md-4 mb-3">
+                <label asp-for="Urgency" class="form-label"></label>
+                <select asp-for="Urgency"
+                        class="form-select"
+                        asp-items="Html.GetEnumSelectList<PimIVSupportDesk.Models.TicketUrgency>()">
+                </select>
+                <span asp-validation-for="Urgency" class="text-danger"></span>
+            </div>
+        }
+        else
+        {
+            <!-- Colaborador: apenas visualiza a urgência -->
+            <div class="col-md-4 mb-3">
+                <label class="form-label">Urgência</label>
+                <input class="form-control" value="@Model.Urgency" disabled />
+                <div class="form-text">
+                    A urgência é definida automaticamente pela categoria do chamado.
+                </div>
+            </div>
+        }
+    </div>
+
+    <button type="submit" class="btn btn-primary">Salvar</button>
+    <a asp-action="Index" class="btn btn-outline-secondary ms-2">Cancelar</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

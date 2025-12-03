@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\carlo\\Downloads\\facul\\SistemaWebPimIV\\SistemaWebPimIV\\PimIVSupportDesk\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.PimIVSupportDesk.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.PimIVSupportDesk.props",
+      "PackagePath": "build\\PimIVSupportDesk.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.PimIVSupportDesk.props",
+      "PackagePath": "buildMultiTargeting\\PimIVSupportDesk.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.PimIVSupportDesk.props",
+      "PackagePath": "buildTransitive\\PimIVSupportDesk.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

@@ -1,0 +1,16 @@
+@model PimIVSupportDesk.Models.Category
+@{
+    ViewData["Title"] = "Excluir categoria";
+}
+
+<h3>Excluir categoria</h3>
+
+<div class="alert alert-warning">
+    Tem certeza que deseja excluir a categoria <strong>@Model.Name</strong>?
+</div>
+
+<form asp-action="Delete">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Excluir</button>
+    <a asp-action="Index" class="btn btn-outline-secondary ms-2">Cancelar</a>
+</form>

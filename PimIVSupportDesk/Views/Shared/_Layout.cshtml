@@ -1,0 +1,163 @@
+@using System.Security.Claims
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Sistema De ChamadoIA</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+
+    <!-- Tema Bootswatch Readable -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.3/dist/readable/bootstrap.min.css" />
+
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    @{
+        var controller = ViewContext.RouteData.Values["controller"]?.ToString();
+        var action = ViewContext.RouteData.Values["action"]?.ToString();
+        bool isAuthPage = controller == "Account" && (action == "Login" || action == "Register");
+    }
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-dark bg-primary mb-4">
+        <div class="container-fluid">
+
+            <!-- Botão de 3 barrinhas -->
+            @if (!isAuthPage)
+            {
+                <button class="navbar-toggler me-2"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#mainNavbar"
+                        aria-controls="mainNavbar"
+                        aria-expanded="false"
+                        aria-label="Alternar navegação">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            }
+
+            <!-- Nome centralizado (volta para Home/Index) -->
+            <a class="navbar-brand mx-auto text-center"
+               asp-controller="Home"
+               asp-action="Index">
+                Sistema De ChamadoIA
+            </a>
+
+
+            <!-- Usuário à direita -->
+            <div class="d-flex align-items-center">
+                @if (User.Identity?.IsAuthenticated ?? false)
+                {
+                    <span class="navbar-text me-2 d-none d-sm-inline">
+                        Olá, @User.Identity!.Name
+                    </span>
+                    <form asp-controller="Account" asp-action="Logout" method="post" class="d-inline">
+                        <button type="submit" class="btn btn-outline-light btn-sm">Sair</button>
+                    </form>
+                }
+            </div>
+        </div>
+
+        <!-- Menu que abre ao clicar nas 3 barrinhas -->
+        @if (!isAuthPage)
+        {
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav w-100 px-3 pb-2">
+                    @if (User.Identity?.IsAuthenticated ?? false)
+                    {
+                        <!-- Links gerais -->
+                        <li class="nav-item">
+                            <a class="nav-link" asp-area="" asp-controller="Home" asp-action="Index">
+                                Início
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" asp-area="" asp-controller="Tickets" asp-action="Index">
+                                Meus chamados
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" asp-area="" asp-controller="Faq" asp-action="Index">
+                                FAQ / Ajuda
+                            </a>
+                        </li>
+
+                        @* Bloco de navegação de suporte – só Admin/Técnico *@
+                        @if (User.IsInRole("Administrador") || User.IsInRole("Tecnico"))
+                        {
+                            <li class="nav-item mt-3">
+                                <span class="nav-link disabled text-uppercase small">
+                                    Área de suporte
+                                </span>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" asp-area="Admin" asp-controller="Home" asp-action="Index">
+                                    Painel de Suporte
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" asp-area="" asp-controller="Tickets" asp-action="Fila">
+                                    Fila de chamados
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" asp-area="" asp-controller="Tickets" asp-action="Recentes">
+                                    Chamados recentes
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" asp-area="Admin" asp-controller="Categories" asp-action="Index">
+                                    Categorias
+                                </a>
+                            </li>
+
+                            @if (User.IsInRole("Administrador"))
+                            {
+                                <li class="nav-item">
+                                    <a class="nav-link" asp-area="Admin" asp-controller="Home" asp-action="ResumoIA">
+                                        Resumo IA dos chamados
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" asp-area="Admin" asp-controller="Home" asp-action="HistoricoIA">
+                                        Histórico de relatórios IA
+                                    </a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" asp-area="Admin" asp-controller="Users" asp-action="Index">
+                                        Gestão de usuários
+                                    </a>
+                                </li>
+                            }
+                        }
+                    }
+                </ul>
+            </div>
+        }
+
+    </nav>
+
+    <!-- CONTEÚDO -->
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>
